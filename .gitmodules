@@ -1,0 +1,24 @@
+[submodule "blocksifr-workspace/cortextrace"]
+	path = blocksifr-workspace/cortextrace
+	url = https://github.com/blocksifrdev/cortextrace.git
+	branch = main
+[submodule "blocksifr-workspace/execution-exchange"]
+	path = blocksifr-workspace/execution-exchange
+	url = https://github.com/blocksifrdev/execution-exchange.git
+	branch = hardening/production-evidence-authority
+[submodule "blocksifr-workspace/frontdesk_v001"]
+	path = blocksifr-workspace/frontdesk_v001
+	url = https://github.com/blocksifrdev/frontdesk_v001.git
+	branch = codex/gtm-adoption-updates
+[submodule "blocksifr-workspace/runtime-authority"]
+	path = blocksifr-workspace/runtime-authority
+	url = https://github.com/blocksifrdev/runtime-authority.git
+	branch = codex/gtm-adoption-updates
+[submodule "blocksifr-workspace/scim-re"]
+	path = blocksifr-workspace/scim-re
+	url = https://github.com/blocksifrdev/scim-re.git
+	branch = codex/gtm-adoption-updates
+[submodule "blocksifr-workspace/ttp-protocol"]
+	path = blocksifr-workspace/ttp-protocol
+	url = https://github.com/blocksifrdev/ttp-protocol.git
+	branch = codex/gtm-adoption-updates

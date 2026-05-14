@@ -15,15 +15,6 @@ cortextrace-share.*
 cortextrace-pr-comment.*
 cortextrace.receipt.json
 
-# Sub-repos (independently versioned — each has its own .git)
-# Use git submodule commands to interact with these
-cortextrace/
-execution-exchange/
-frontdesk_v001/
-runtime-authority/
-scim-re/
-ttp-protocol/
-
 # Build output
 dist/
 .tmp/
