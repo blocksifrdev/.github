@@ -1,0 +1,4 @@
+# Ignore everything at the home directory level — only track blocksifr-workspace/
+/*
+!/.gitignore
+!/blocksifr-workspace/

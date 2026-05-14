@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# CortexTrace session artifacts — regenerate locally with: cortextrace report
+.cortextrace/
+cortextrace-*.html
+cortextrace-*.svg
+cortextrace-report.*
+cortextrace-share.*
+cortextrace-pr-comment.*
+cortextrace.receipt.json
+
+# Sub-repos (independently versioned — each has its own .git)
+# Use git submodule commands to interact with these
+cortextrace/
+execution-exchange/
+frontdesk_v001/
+runtime-authority/
+scim-re/
+ttp-protocol/
+
+# Build output
+dist/
+.tmp/
+
+# Editor
+.vscode/settings.json

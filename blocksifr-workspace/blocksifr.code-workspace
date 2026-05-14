@@ -1,0 +1,25 @@
+{
+  "folders": [
+    {
+      "name": "Trust Transfer Protocol",
+      "path": "./ttp-protocol"
+    },
+    {
+      "name": "Runtime Authority Protocol",
+      "path": "./runtime-authority"
+    },
+    {
+      "name": "SCIM-RE",
+      "path": "./scim-re"
+    },
+    {
+      "name": "FrontDesk",
+      "path": "./frontdesk_v001"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.git": false
+    }
+  }
+}
